@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+events_log.jsonl
+*.tmp
+*.tmp.mp4
+.vs/
+.idea/
+.vscode/
+bin/Debug/
+bin/Release/
+obj/
