@@ -105,6 +105,11 @@ Tested and verified in real gameplay:
 
 ---
 
+### 🎬 Ready-made app: HuntReplay Studio
+Want highlights without writing code? [HuntReplay Studio](https://github.com/Mlovo/HuntOpenHighlights) is a standalone clip recorder for Hunt: Showdown 1896 built on the same event bus: GPU encoding, automatic kill clips, a gallery and a built-in player in one portable EXE.
+
+---
+
 ### 🤝 Feedback & Community
 
 * **Tested another game?** If you test OpenHighlights with other games and confirm they work, please open an Issue or Pull Request to let us know! We would love to expand the verified games list together.
@@ -222,6 +227,11 @@ server.start()
 
 > [!NOTE]
 > Проверено на видеокартах AMD Radeon. Если вы проверите другие игры — напишите нам в Issues!
+
+---
+
+### 🎬 Готовое приложение: HuntReplay Studio
+Нужны хайлайты без программирования? [HuntReplay Studio](https://github.com/Mlovo/HuntOpenHighlights) — автономный рекордер клипов для Hunt: Showdown 1896 на той же шине событий: запись на видеокарте, автоматические клипы с убийствами, галерея и встроенный плеер в одном портативном EXE.
 
 ---
 
